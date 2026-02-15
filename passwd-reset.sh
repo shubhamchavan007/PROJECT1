@@ -3,8 +3,8 @@
 
 <<info
 
-here the passwd of an existing user
 
+here the passwd was recreated
 info
 
 
